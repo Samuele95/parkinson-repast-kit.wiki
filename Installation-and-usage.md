@@ -1,7 +1,7 @@
 ## Installation
 
 1. **Download the installer:**
-   Download the installer package from the [releases](https://github.com/your-username/PRKModel/releases) section.
+   Download the installer package from the [releases](https://github.com/Samuele95/parkinson-repast-kit/releases/tag/v1.0.0) section.
 
 2. **Run the installer:**
    Follow the instructions provided by the installer. Ensure that you have a Java Runtime Environment (JRE) installed.
